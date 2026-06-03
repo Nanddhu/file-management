@@ -39,7 +39,7 @@ function UploadPage({ files, setFiles, setSelectedFileId }) {
         : extension === ".doc"
           ? "Preview for DOC file.\n\nLegacy DOC preview content can be shown here."
           : "This is extracted preview text from the DOCX file.\n\nHeadings, paragraphs, and other extracted text can appear here.";
-
+    
     const newFile = {
       id: Date.now(),
       name: file.name,
@@ -54,6 +54,7 @@ function UploadPage({ files, setFiles, setSelectedFileId }) {
     setMessageType("success");
     return true;
   };
+  #demo
 
   const handleChange = (e) => {
     const file = e.target.files?.[0];
