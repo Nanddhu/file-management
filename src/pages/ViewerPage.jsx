@@ -7,8 +7,8 @@ function ViewerPage({ files, selectedFileId, setSelectedFileId }) {
   return (
     <div
       style={{
-        minHeight: "100vh",
-        display: "grid",
+        MinHeight: "100vh",
+        Display: "grid",
         gridTemplateColumns: "30% 70%",
         background: "linear-gradient(135deg, #0d0711, #160d1c 45%, #110913)",
       }}
